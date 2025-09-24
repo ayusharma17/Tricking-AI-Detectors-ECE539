@@ -1,0 +1,6 @@
+# requirements file for python packages/dependencies
+torch
+scikit-learn
+pandas
+pip
+numpy
